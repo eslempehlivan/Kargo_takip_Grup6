@@ -34,8 +34,7 @@ Sistem sayesinde kargolar gerçek zamanlı takip edilir, hareket geçmişi kayı
 | **4. Hafta** | Tamamlama, geliştirme ve test | • Admin panel (kargo ekleme, listeleme)<br>• API testleri<br>• Hata düzeltmeleri<br>• Tüm sistem test edildi<br>• Proje final hali |
 
 ---
-https://kargotakipgrup6-production.up.railway.app
-----
+
 ## Ekip Üyeleri
 | İsim Soyisim |
 |-------------|
