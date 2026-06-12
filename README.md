@@ -34,6 +34,8 @@ Sistem sayesinde kargolar gerçek zamanlı takip edilir, hareket geçmişi kayı
 | **4. Hafta** | Tamamlama, geliştirme ve test | • Admin panel (kargo ekleme, listeleme)<br>• API testleri<br>• Hata düzeltmeleri<br>• Tüm sistem test edildi<br>• Proje final hali |
 
 ---
+https://sistem.kargo-takip-grup-6.workers.dev
+---
 
 ## Ekip Üyeleri
 | İsim Soyisim |
